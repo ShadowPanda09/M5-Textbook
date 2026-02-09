@@ -4,8 +4,8 @@
 
       Tipton Turbines
       Baseball Schedule Data
-      Author: 
-      Date:   
+      Author: Ryan Schutte
+      Date:   2/9/26
 
       Filename: schedule.js
 */
